@@ -1,0 +1,13 @@
+GPT Table:
+------------------------------------
+preloader: Offset: 0x0, Length: 0x40000
+lk: Offset: 0x40000, Length: 0x80000
+boot: Offset: 0xc0000, Length: 0x2000000
+recovery: Offset: 0x20c0000, Length: 0x2000000
+nvram: Offset: 0x40c0000, Length: 0x5000000
+nvdata: Offset: 0x90c0000, Length: 0x2000000
+persist: Offset: 0xb0c0000, Length: 0x3000000
+protect1: Offset: 0xe0c0000, Length: 0x800000
+seccfg: Offset: 0xe8c0000, Length: 0x80000
+super: Offset: 0xe940000, Length: 0x80000000
+userdata: Offset: 0x89440000, Length: 0x40000000
